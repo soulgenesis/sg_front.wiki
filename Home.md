@@ -1,6 +1,6 @@
 # https://domain.com/
-  -- images/
 
+  -- images/
     -- 1/
       -- 0.jpg
       -- ....
